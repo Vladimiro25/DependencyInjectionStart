@@ -15,6 +15,8 @@ class Component {
     }
 
     fun inject(activity: Activity){
-        activity.computer = getComputer()
+//        activity.keyboard = Keyboard()
+//        activity.mouse = Mouse()
+//        activity.monitor = Monitor()
     }
 }
